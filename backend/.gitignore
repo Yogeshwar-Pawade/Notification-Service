@@ -1,0 +1,14 @@
+node_modules
+.env
+dist
+coverage
+logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+
+
+
+

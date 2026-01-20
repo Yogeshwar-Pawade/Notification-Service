@@ -1,0 +1,14 @@
+// Application constants
+const CONVERSATION_TEXT_TRUNCATE_LENGTH = 500;
+const DEFAULT_PORT = 5000;
+const DEFAULT_NODE_ENV = 'development';
+const DEFAULT_CORS_ORIGIN = '*';
+const DEFAULT_USER_ID = 'default_user';
+
+module.exports = {
+  CONVERSATION_TEXT_TRUNCATE_LENGTH,
+  DEFAULT_PORT,
+  DEFAULT_NODE_ENV,
+  DEFAULT_CORS_ORIGIN,
+  DEFAULT_USER_ID,
+};

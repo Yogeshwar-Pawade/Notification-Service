@@ -1,0 +1,10 @@
+.DS_Store
+**/node_modules
+**/.env
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+
+firebase-service-account.json
+*.json
